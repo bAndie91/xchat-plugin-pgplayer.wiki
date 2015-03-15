@@ -1,0 +1,8 @@
+=== How to start pgp encrypt most quickly? ===
+Type <code>/PGP START</code> on a query (dialog) chat tab/window!
+
+=== How do I use my secondary secret key for signing? ===
+ /PGP IDENT my_other@key.net
+
+=== Does pgp-layer plugin follow nick change on established sessions? ===
+Only if you are on common channel with your peer. (ie. you got "Change Nick" event)
