@@ -1,0 +1,9 @@
+= Installation =
+
+# Copy the plugin to the dedicated location of xchat!
+#:<pre>cp pgp-layer.pl ~/.xchat2/plugins/</pre>
+# Install Depends
+# Start xchat,
+## the plugin will autoload.
+## if not, load it manually:
+##:<pre>/load .xchat2/plugins/pgp-layer.pl</pre>
